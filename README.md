@@ -35,7 +35,7 @@ My day-to-day work at respond.io happens in private repositories on a separate w
 
 ## About these repos
 
-The repositories here are my public portfolio: personal test-automation frameworks and small tools, built mostly in 2026. They run against public demo sites and APIs, not against any employer's systems, and they are separate from my work at respond.io. Quvantic is the agency I founded.
+The repositories here are my public portfolio: personal test-automation frameworks and small tools, built mostly in 2026. They run against public demo sites and APIs, not against any employer's systems, and they are separate from my work at respond.io.
 
 ## Selected repositories
 
